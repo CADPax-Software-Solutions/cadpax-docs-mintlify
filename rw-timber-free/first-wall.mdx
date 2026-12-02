@@ -1,0 +1,37 @@
+---
+title: "Create your first Free wall"
+sidebarTitle: "Your first wall"
+description: "Draw a sample RW Timber Free wall, set its post layout, and inspect backing and modifier behaviour."
+---
+
+Start in a test drawing with [RW Timber Free installed](/rw-timber/installation). The sample dimensions below demonstrate the controls; they are not structural recommendations.
+
+<Steps>
+  <Step title="Draw a straight wall">
+    Select **RW Timber Free** and draw its start-to-end line on a design layer. Set **Wall Length** to `4000 mm`.
+  </Step>
+  <Step title="Set the wall datum">
+    Choose **Wall Reference: Bottom of Wall**, **Wall Height: 1200 mm** and **Vertical Incline: 0**. Start with a vertical wall so its datums are easy to see.
+  </Step>
+  <Step title="Set the distribution">
+    Open **Distribution** after **General** in the Object Info palette. Choose **Spacing (MAX)** with **Maximum Post Spacing: 1000 mm**. Set both offsets to zero and **End Posts: Show Both**. This gives five posts over four intervals.
+  </Step>
+  <Step title="Set the components">
+    Turn **Show Backing** on and set thickness to `50 mm`. Choose square posts with width `100 mm` and circular footings with diameter `450 mm`.
+
+    Choose **Custom** embedment `1200 mm`, adjustment `0`, footing top offset `0` and bottom cover `100 mm`.
+  </Step>
+  <Step title="Inspect the wall">
+    Check the backing, posts and footings in a 3D view, then switch to Top/Plan. **Wall Information**, at the end of the OIP, reports the calculated levels.
+  </Step>
+  <Step title="Try the modifier guides">
+    Choose **Top and Bottom** under **Modifier Type**. Turn **Show Backing** off: the backing disappears from 3D and Top/Plan, and the top guide moves onto the posts' top back edges. The bottom guide stays at the wall bottom.
+
+    Turn backing on again to restore its solid and wall-edge top guide.
+  </Step>
+  <Step title="Try staged editing">
+    Open **Settings**, change a value and click **Cancel** to keep the existing wall. Open it again and use **OK** to validate and save an edit.
+  </Step>
+</Steps>
+
+Next, explore [Settings](/rw-timber-free/settings), [batter and distribution](/rw-timber/wall-and-distribution), and [posts and footings](/rw-timber/posts-and-footings).

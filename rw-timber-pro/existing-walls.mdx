@@ -1,0 +1,36 @@
+---
+title: "Existing walls and legacy conversion"
+sidebarTitle: "Existing walls"
+description: "Understand how legacy RW Timber, Free and Pro objects coexist, and the scope of the separate legacy conversion helper."
+---
+
+## Installing another edition does not convert objects
+
+**RW Timber**, **RW Timber Free** and **RW Timber Pro** have different object definitions. Adding Pro to your workspace does not replace existing legacy or Free objects. Keep the old plugin available for drawings that still contain its objects.
+
+No automatic Free-to-Pro conversion is documented for the current release. Contact [CADPax](https://cadpax.com/) before planning a bulk migration.
+
+## Separate legacy-to-Pro helper
+
+<Note>
+  A separate legacy **RW Timber → RW Timber Pro** conversion helper exists in the development tooling. It is not a menu command bundled in the encrypted Pro payload. Arrange access and build compatibility with CADPax before using it.
+</Note>
+
+The helper's workflow is to preview a report, create overlapping Pro copies while retaining originals, verify the generated batch, then review it in 3D and Top/Plan. Only eligible, verified originals without reported losses can be replaced automatically.
+
+Important differences include:
+
+- Legacy Number mode counts intervals; Pro counts displayed posts.
+- Matched legacy embedment can become a fixed Custom value to preserve the previous minimum.
+- Positive legacy footing offsets are reported and set to zero rather than silently negated.
+- Pro can create real cap and chamfer geometry where the inspected legacy renderer did not.
+- Drainage coils, attached records, custom texture mapping and child overrides are not fully transferred. Reported losses retain originals for review.
+- Nested objects are outside the supported conversion scope.
+
+## Sloped legacy walls
+
+The helper can approximate a sloped legacy wall with **multiple independent straight Pro walls**. Each bay retains a level physical top and bottom. Top guides connect successive bay tops; the final bay's top guide stays level. Original sloped sources are retained.
+
+Converted inclined bays can carry conversion metadata that makes top-guide height adjustments follow the batter. That behaviour requires a compatible Pro runtime; it must not be assumed on older installed builds. It is not a general sloping-wall mode.
+
+Always work from a backed-up drawing, review the conversion report, inspect both original and replacement geometry, and confirm the site-model workflow separately.

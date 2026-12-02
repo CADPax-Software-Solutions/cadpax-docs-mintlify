@@ -1,0 +1,54 @@
+---
+title: "Posts, footings and embedment"
+sidebarTitle: "Posts and footings"
+description: "Choose post and footing sections, set embedment and cover, and control the footing top relative to finished ground level."
+---
+
+Free and Pro use the same post and footing controls. Choose structural dimensions from your project design; the plug-in does not calculate required sizes.
+
+## Section shapes
+
+| Shape | Active dimensions |
+| --- | --- |
+| Square | Width; the same size is used in both section directions. |
+| Rectangular | Width and depth. |
+| Circular | Diameter. |
+
+Inactive dimensions hide in the Object Info palette and disable in Settings. Their values remain stored so switching shapes does not erase your inputs.
+
+A post must fit inside its centred footing. Rectangular footings must contain the post's width and depth; a circular footing must contain a rectangular post's diagonal.
+
+## Embedment mode
+
+- **Custom:** enter **Embedment Depth** directly.
+- **Match Post Height:** resolve embedment from the exposed inclined post-face height. The custom depth field becomes read-only.
+
+**Embedment Adjustment** adds to the resolved depth. A negative adjustment reduces it. The resulting physical footing depth must remain positive.
+
+For example, Custom depth `1200 mm` with adjustment `100 mm` gives a 1300 mm physical footing depth.
+
+These distances follow the inclined post axis. With batter, they are not simply world-vertical dimensions. In Pro, a cap can reduce the exposed height used by matched embedment.
+
+## Footing top below FGL
+
+**FGL** means finished ground level at the wall-bottom datum.
+
+- `0` places the footing top at that datum.
+- A negative value lowers the footing top along the inclined axis.
+- A positive value is corrected to `0`, with an explanatory message.
+
+Lowering a footing does not move the wall-bottom modifier guide to the new footing elevation.
+
+## Post bottom cover
+
+**Post Bottom Cover** leaves the specified distance between the footing bottom and the post bottom, measured along the post axis. Enter a non-negative value smaller than the effective footing depth.
+
+Cover changes where the post sits inside its footing. It does not extend the footing or change the requested post distribution.
+
+## Post tops
+
+Free uses the default post top. Pro adds **Post Top Type: Chamfer** for square and rectangular posts; circular posts remain circular. A Pro cap trims the supporting geometry to its underside.
+
+## Check the assembly
+
+Inspect the wall in 3D after changing batter, embedment, cover or footing offset. Check the actual post/footing intersection as well as the input values. For plan graphics, see [plan display and classes](/rw-timber/plan-and-classes).

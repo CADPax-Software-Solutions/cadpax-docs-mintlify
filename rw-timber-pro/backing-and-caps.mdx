@@ -1,0 +1,51 @@
+---
+title: "Backing profiles and top caps"
+sidebarTitle: "Backing and caps"
+description: "Choose Simple, Boards, D Profile or Full Round backing, control course placement, and adjust the Pro top cap."
+---
+
+## Backing board types
+
+| Type | Geometry | Active size inputs |
+| --- | --- | --- |
+| Simple | One continuous backing solid | Thickness / Depth |
+| Boards | Separate rectangular courses | Height and Thickness / Depth |
+| D Profile | Courses with a flat retained face and curved face toward the posts | Height and Thickness / Depth |
+| Full Round | Circular courses | Diameter |
+
+For D Profile, depth must be positive and no greater than half the height. A `100 mm` height with `50 mm` depth is a half-round; `150 mm` with `50 mm` depth is a shallower profile.
+
+Only the dimensions used by the selected profile are active. Switching profiles preserves the other stored sizes.
+
+## Start courses from Top or Bottom
+
+**Start From: Bottom** repeats full-size courses upward. **Top** repeats them downward from the upper wall boundary, below the cap when one is present. The opposite boundary receives the partial course.
+
+Course heights follow the inclined backing plane. Courses keep their section size and are trimmed to the wall envelope; the cap's horizontal underside may also trim a section across its thickness. Each course spans the full wall length.
+
+## Piece Count
+
+**Piece Count** is calculated after regeneration. It counts non-empty modelled courses, including trimmed pieces. **Simple** has no discrete courses, so its count is zero and the control hides.
+
+For worksheet use, the numeric field is `board_count` in the `RW Timber Pro` record. It does not include waste, spares, joints or the number of stock lengths needed along a course.
+
+## Top cap
+
+Choose **Top Cap Type: Wall Cap** and enter positive width and thickness. The cap occupies the upper zone of the wall; backing and posts trim to its underside rather than passing through it.
+
+Choosing **None** hides the cap dimensions, offsets and cap class in the OIP. Settings disables those rows and preserves their values.
+
+## Cap end offsets
+
+Offsets follow local X, from the wall start toward the wall end.
+
+| Control | Positive | Negative |
+| --- | --- | --- |
+| Start Offset | Trims the start | Extends before the start |
+| End Offset | Extends past the end | Trims the end |
+
+**Example:** for a 4000 mm wall, Start `-100 mm` and End `200 mm` give a 4300 mm cap, from station -100 to 4200. The remaining cap length must be positive.
+
+Cap offsets change the cap solid and its plan footprint. They do not move the wall, post stations or modifier ends. The cap underside still supplies the wall-wide trimming plane, including where an end has been shortened.
+
+See [modifier guides](/rw-timber-pro/modifiers) for the separate controls that trim or extend site-guide geometry.

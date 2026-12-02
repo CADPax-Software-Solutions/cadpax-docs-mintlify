@@ -1,0 +1,59 @@
+---
+title: "Pro control reference"
+sidebarTitle: "Settings reference"
+description: "Find the Pro wall, backing, cap, foundation, distribution, modifier, graphics and calculated-information controls."
+---
+
+Select a Pro wall for direct Object Info edits, or use **Settings** to stage changes. **OK** validates the candidate and saves it; **Cancel** leaves stored values unchanged. A valid Pro entitlement is required to edit the full settings.
+
+## General and wall information
+
+| Control | Purpose |
+| --- | --- |
+| Wall Length | Length of the straight wall. |
+| Wall Reference | Top of Wall or Bottom of Wall insertion datum. |
+| Wall Height | Positive vertical difference between the datums. |
+| Vertical Incline | Cross-wall batter in degrees. |
+| Start/End Top and Bottom of Wall RL | Calculated world elevations; read-only. |
+
+See [wall and distribution](/rw-timber/wall-and-distribution) for reference and set-out examples.
+
+## Components
+
+| Group | Controls |
+| --- | --- |
+| Backing Board | Type, Start From, Height, Thickness / Depth, Diameter and calculated Piece Count. |
+| Top Cap | Type, Width, Thickness, Start Offset and End Offset. |
+| Posts | Shape, Width, Depth, Diameter, Top Type, End Condition and 2D Display. |
+| Footings | Shape, Width, Depth, Diameter, Embedment Mode, Embedment Depth, Footing Top Below FGL, Embedment Adjustment and Post Bottom Cover. |
+
+Only dimensions relevant to the chosen shape/profile are active. Square uses width, Circular uses diameter and Rectangular uses width/depth. Cap controls disable when the cap is None. Custom embedment depth is editable only in Custom mode.
+
+See [backing and caps](/rw-timber-pro/backing-and-caps), [posts and footings](/rw-timber/posts-and-footings), and [plan display](/rw-timber/plan-and-classes).
+
+## Distribution
+
+| Control | Editing rule |
+| --- | --- |
+| Distribution Mode | Spacing, Spacing (MAX) or Number. |
+| Maximum Post Spacing | Input for Spacing (MAX). |
+| Post Spacing / Resolved Post Spacing | Input for Spacing; calculated result in the other modes. |
+| Post Count | Displayed-count input in Number mode; read-only otherwise. Confirm the actual layout in the drawing. |
+| Start Offset | Zero or positive, inside the wall. |
+| End Offset | Zero or negative, inside the wall. |
+
+Post End Condition is part of the set-out behaviour even when you find it under Posts.
+
+## Site Modifiers
+
+Choose the top/bottom **Modifier Type** and optional **Bottom Modifier Type**. The **X Offsets** and **Z Offsets** groups each contain Start and End, with separate Top and Bottom fields.
+
+These eight signed endpoint controls affect guides only. Their limits and examples are in [modifier guides](/rw-timber-pro/modifiers).
+
+## Graphics
+
+Assign classes for backing, cap, posts, footings and modifier guides. Unset component classes inherit the plug-in object's overall class. The cap class is inactive while the cap is None.
+
+## Version and support
+
+Use the Settings information/version display to identify your installed build. This reference describes Pro 1.2.2 source behaviour; an older encrypted package may differ. Use [troubleshooting](/rw-timber/troubleshooting) for licensing, validation or missing-control problems.

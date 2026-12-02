@@ -1,0 +1,62 @@
+---
+title: "Pro modifier guides and offsets"
+sidebarTitle: "Modifier guides"
+description: "Create top/bottom guides, choose additional bottom edges, and adjust guide endpoint X and Z values without changing wall solids."
+---
+
+Choose **None**, **Top Only**, **Bottom Only** or **Top and Bottom** under **Modifier Type**. The plugin creates open guide geometry for your normal Vectorworks site-model workflow; it does not update the site model itself.
+
+## Guide datums
+
+- Simple and Boards use their established wall-edge datums.
+- An enabled cap supplies the top guide's back top edge.
+- D Profile bottom guides follow the flat retained face; Full Round bottom guides follow the centre plane. Their elevation stays at the wall-bottom/FGL datum.
+- Uncapped curved-profile top guides follow the exposed cut edge or the profile's flat/centre plane, as applicable.
+
+Inspect these positions in 3D when changing profiles or adding a cap.
+
+## Bottom Modifier Type
+
+| Choice | Output |
+| --- | --- |
+| Wall Edge | The long wall-bottom guide. |
+| Wall Edge + Post Edge | Adds the post-edge helper guides at the wall-bottom/FGL datum. |
+| Wall Edge + Footing Edge | Adds outward/front footing-edge helper guides at the wall-bottom/FGL datum. |
+
+The extra guides do not drop to the footing top when **Footing Top Below FGL** is negative.
+
+## X offsets: trim or extend the long guides
+
+Under **X Offsets**, set **Start > Top / Bottom** and **End > Top / Bottom** independently.
+
+| Endpoint | Positive X | Negative X |
+| --- | --- | --- |
+| Start | Shortens from the start | Extends before the start |
+| End | Extends beyond the end | Shortens from the end |
+
+For example, Start `100 mm` and End `-100 mm` leave a 100 mm gap at each end. The long guide must retain a positive length.
+
+X offsets do not move the wall solids, post stations or separate post/footing helpers.
+
+## Z offsets: raise or lower guide ends
+
+Under **Z Offsets**, use the corresponding Start/End Top/Bottom fields:
+
+- Positive Z raises the endpoint.
+- Negative Z lowers it.
+- Equal start/end offsets translate the guide uniformly.
+- Unequal offsets create a straight sloping guide between the adjusted endpoints.
+
+The bottom long guide follows the inclined wall plane as its elevation changes. Additional bottom helpers follow its adjusted height slope while retaining their plan positions and edge datum.
+
+On an ordinary Pro wall, changing the top guide's Z does not shift its Y position along the batter. Separately converted stepped walls can carry different behaviour; see [existing walls](/rw-timber-pro/existing-walls).
+
+<Note>
+  Guide offsets do not slope or change the physical wall. Use separate wall objects where the structural wall needs a step.
+</Note>
+
+## Validation and inactive controls
+
+The top guide must not fall below the bottom guide, and the bottom must not rise above the top. Equal elevations are allowed. With only one guide enabled, the opposite unadjusted wall edge supplies the limit.
+
+Invalid crossing values are rejected with a message identifying the control, value and limit. Controls for an inactive top or bottom guide hide in the OIP and disable in Settings; their values remain stored.

@@ -1,0 +1,37 @@
+---
+title: "Plan display and component classes"
+sidebarTitle: "Plan display and classes"
+description: "Control post projection in Top/Plan and assign classes to backing, posts, footings, caps and modifier guides."
+---
+
+RW Timber generates both 3D geometry and a Top/Plan representation. You do not need to draw separate post or footing symbols for the same wall.
+
+## Post plan display
+
+| Choice | Post geometry shown in Top/Plan |
+| --- | --- |
+| Default | The post projection clipped at its FGL intersection. |
+| Show Below FGL | The post projection clipped at the footing top face. |
+| Show Below FGL + Embed | The full physical post, including its embedded portion. |
+
+These choices change the plan representation, not the physical embedment or footing depth. With batter, the footprint can extend beyond the post-top position.
+
+Backing and footing footprints sit behind the post display. Pro also draws a footprint for an enabled cap. In Free, switching **Show Backing** off removes both its 3D solid and its Top/Plan footprint.
+
+## Assign component classes
+
+Use **Graphics** in the Object Info palette or **Classes** in Free Settings to assign classes for backing, posts, footings and modifier guides. Pro also has a cap class.
+
+Leave a component class unset to inherit the overall plug-in object's class, or choose an existing class. The plugin does not require office-specific class names.
+
+For consistent drawings, set the class attributes and visibility in your document, then check both the overall object class and its component classes in the relevant viewport.
+
+## Conditional controls
+
+- Free hides its backing class when **Show Backing** is off.
+- Free hides its modifier class when **Modifier Type** is **None**.
+- Pro hides the cap class and cap dimensions when **Top Cap Type** is **None**.
+
+Settings disables irrelevant rows while preserving their stored choices. Re-enabling a feature restores its earlier settings.
+
+If a component is missing, first check [troubleshooting](/rw-timber/troubleshooting) before changing geometry dimensions.

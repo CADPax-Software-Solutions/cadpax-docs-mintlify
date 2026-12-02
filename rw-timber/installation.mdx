@@ -1,0 +1,64 @@
+---
+title: "Install RW Timber"
+sidebarTitle: "Installation and licensing"
+description: "Install the correct Free or Pro package, add the tool to your workspace, and distinguish product licensing from Vectorworks signing."
+---
+
+Use the CADPax package supplied for your Vectorworks version. The current verified test host is **Vectorworks 2026 on Windows**. Do not assume a VW2026 binary works in VW2025 or VW2027, or that a separate macOS package has been verified.
+
+## Install the supplied package
+
+<Steps>
+  <Step title="Save your work and close Vectorworks">
+    Save your drawings before adding or replacing plug-in files.
+  </Step>
+  <Step title="Install the runtime files">
+    Follow the instructions supplied with your download. If you receive loose runtime files, place them in the **Plug-ins** folder inside your Vectorworks user folder, preserving the supplied structure.
+
+    The standard Windows VW2026 location is `%APPDATA%\Nemetschek\Vectorworks\2026\Plug-ins`. Your installation may use a different user folder.
+
+    | Edition | Runtime files |
+    | --- | --- |
+    | Free | `RW Timber Free.vso` |
+    | Pro | `RW Timber Pro.vso` and the supplied `assets_rw_timber.vwr` resource container |
+
+    Use the encrypted package supplied by CADPax. Development Python files and encryption staging files are not installation files.
+  </Step>
+  <Step title="Reopen Vectorworks">
+    Reopen the matching Vectorworks version. If the supplied build requires a startup decision, read the signing note below before enabling it.
+  </Step>
+  <Step title="Add your tool to the workspace">
+    Choose **Tools > Workspaces > Edit Current Workspace**. Find **RW Timber Free** or **RW Timber Pro** among the available tools and add it to a tool set.
+
+    Adding a new edition does not rename or replace the older **RW Timber** tool.
+  </Step>
+  <Step title="Test in a drawing">
+    Open a test drawing, place a short wall and open **Settings**. Check both a 3D view and Top/Plan before using the object on a project.
+  </Step>
+</Steps>
+
+## Free licensing
+
+RW Timber Free does not require a CADPax product licence file, activation or a trial extension. Its Settings controls remain available without a paid entitlement.
+
+## Pro licensing
+
+RW Timber Pro uses a CADPax product licence file. The entitlement must cover **RW Timber Pro**, your Vectorworks serial and the Vectorworks year you are using. A licence for the older **RW Timber** name is not automatically a Pro entitlement.
+
+Use the licence file and placement instructions supplied by CADPax. Do not rename or edit the file. If Settings shows **&lt;UNLICENSED&gt;**, open it for the licence notice and contact [CADPax](https://cadpax.com/) with the exact message, installed product version and Vectorworks version.
+
+## Vectorworks signing is separate
+
+Vectorworks checks the plug-in developer's signature at startup. This check is separate from a paid product licence.
+
+<Note>
+  The current Free 1.0.6 test build encrypts successfully, but its issued developer credentials do not yet cover the new **RW Timber Free** name. A Vectorworks startup warning is therefore expected for that specific test build. Enable it only if CADPax supplied the build and you have agreed to test it. Free does not need a paid licence to resolve that warning.
+</Note>
+
+Updated signing coverage is still pending. Accepting a startup warning does not verify the signature.
+
+## Updates
+
+Keep one active copy of each edition. Save your drawings, close Vectorworks, back up the previous runtime files outside its scanned Plug-ins folders, then install the replacement package. Do not store old VSO copies in an archive folder under **Plug-ins**: Vectorworks can discover them as duplicate definitions.
+
+Continue with [your first Free wall](/rw-timber-free/first-wall) or [your first Pro wall](/rw-timber-pro/first-wall).

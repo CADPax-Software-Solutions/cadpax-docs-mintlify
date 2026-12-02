@@ -29,6 +29,36 @@
           "revcloud-plus/troubleshooting",
           "revcloud-plus/release-notes"
         ]
+      },
+      {
+        "group": "RW Timber: shared guides",
+        "pages": [
+          "rw-timber/overview",
+          "rw-timber/installation",
+          "rw-timber/wall-and-distribution",
+          "rw-timber/posts-and-footings",
+          "rw-timber/plan-and-classes",
+          "rw-timber/troubleshooting"
+        ]
+      },
+      {
+        "group": "RW Timber Free",
+        "pages": [
+          "rw-timber-free/overview",
+          "rw-timber-free/first-wall",
+          "rw-timber-free/settings"
+        ]
+      },
+      {
+        "group": "RW Timber Pro",
+        "pages": [
+          "rw-timber-pro/overview",
+          "rw-timber-pro/first-wall",
+          "rw-timber-pro/backing-and-caps",
+          "rw-timber-pro/modifiers",
+          "rw-timber-pro/settings",
+          "rw-timber-pro/existing-walls"
+        ]
       }
     ]
   },

@@ -1,0 +1,48 @@
+---
+title: "RW Timber troubleshooting"
+sidebarTitle: "Troubleshooting"
+description: "Resolve missing tools, disabled controls, licensing messages, unexpected post layouts and modifier-guide behaviour."
+---
+
+<AccordionGroup>
+  <Accordion title="The tool is not in my workspace">
+    Check the installed edition and Vectorworks year, then add **RW Timber Free** or **RW Timber Pro** through **Tools > Workspaces > Edit Current Workspace**. The older **RW Timber** entry is a different object. See [installation](/rw-timber/installation).
+  </Accordion>
+  <Accordion title="Vectorworks shows a signing warning">
+    Signing checks identify the developer; product licensing controls paid features. The current Free test build has a known signing-coverage gap. Only enable a warned build when CADPax supplied it and you agreed to test it. See [the signing note](/rw-timber/installation#vectorworks-signing-is-separate).
+  </Accordion>
+  <Accordion title="Pro Settings shows UNLICENSED">
+    Confirm that your supplied licence covers **RW Timber Pro**, the current Vectorworks serial and year. A legacy RW Timber entitlement is not the same product. Use the licence notice and CADPax's supplied placement instructions; do not edit or rename the licence file.
+  </Accordion>
+  <Accordion title="Thickness or another dimension has disappeared">
+    Controls follow the selected feature. Free hides backing thickness and class when backing is off. Square components use width only, circular components use diameter, and rectangular components use width/depth. Settings keeps the corresponding rows disabled rather than deleting their values.
+  </Accordion>
+  <Accordion title="Post Count or Post Spacing is read-only">
+    Choose the distribution mode for the input you want to change: **Spacing** for Post Spacing, **Spacing (MAX)** for Maximum Post Spacing, or **Number** for Post Count. Other fields may report calculated results. See [distribution](/rw-timber/wall-and-distribution#choose-a-distribution-mode).
+  </Accordion>
+  <Accordion title="The number of posts differs from the interval count">
+    Number mode specifies displayed posts. With both ends visible, four posts create three intervals. End conditions also affect the layout; see [end posts](/rw-timber/wall-and-distribution#end-posts).
+  </Accordion>
+  <Accordion title="My footing offset changed to zero">
+    **Footing Top Below FGL** accepts zero or negative values. Positive values are corrected to zero. To lower the footing, enter a negative distance. See [footings](/rw-timber/posts-and-footings#footing-top-below-fgl).
+  </Accordion>
+  <Accordion title="The wall retained its previous geometry after an edit">
+    Read the validation message. Invalid dimensions or offsets can reject the edit and preserve the last valid output. Check positive dimensions, post fit inside the footing, bottom cover and the remaining set-out or guide span. Settings validates the batch before writing it.
+  </Accordion>
+  <Accordion title="Free's top modifier moved when I hid the backing">
+    This is expected. With backing off, the top guide runs along the **top back edges of the posts**. With backing on, it returns to the wall edge. The bottom guide remains at the wall-bottom datum.
+  </Accordion>
+  <Accordion title="The modifier guides did not change my site model">
+    The plugin creates open guide geometry. It does not create or update a site model. Apply the guides through your normal Vectorworks site-model workflow and inspect the result. Pro endpoint offsets move guides, not the structural wall.
+  </Accordion>
+  <Accordion title="A cap, board or other component is missing">
+    Check whether the feature is available in your edition, then inspect feature choices and class visibility. Free has Simple backing only and no cap. Pro cap/profile controls depend on the installed build. Keep the Pro resource container with its VSO.
+  </Accordion>
+  <Accordion title="Installing Pro did not convert my old walls">
+    Installation does not replace records in an existing drawing. Legacy RW Timber, Free and Pro remain separate object types. Read [existing walls and conversion](/rw-timber-pro/existing-walls).
+  </Accordion>
+</AccordionGroup>
+
+## Contact support
+
+Contact [CADPax](https://cadpax.com/) with the edition, installed plugin version, Vectorworks version and operating system. Include the exact message and a small example drawing or screenshot where appropriate. Describe whether the issue occurs in 3D, Top/Plan or Settings.

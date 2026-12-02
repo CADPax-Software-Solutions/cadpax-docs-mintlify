@@ -1,0 +1,61 @@
+---
+title: "Wall reference and post distribution"
+sidebarTitle: "Wall and distribution"
+description: "Set wall height, batter and insertion reference, then arrange posts by spacing, a spacing limit or a displayed count."
+---
+
+These controls are shared by Free and Pro. Distances use your document units; the examples below use millimetres.
+
+## Wall reference and height
+
+Draw the wall from its start to its end. **Wall Length** follows this direction.
+
+| Control | Effect |
+| --- | --- |
+| Wall Reference: Top of Wall | The insertion elevation anchors the top-of-wall datum; the wall extends down. |
+| Wall Reference: Bottom of Wall | The insertion elevation anchors the bottom-of-wall datum; the wall extends up. |
+| Wall Height | Sets the vertical difference between the wall datums. Enter a positive value. |
+| Vertical Incline | Sets the batter angle in degrees across the wall height. Zero is vertical. |
+
+**Wall Information** reports the calculated start/end top and bottom reduced levels (RLs). These values include the object's insertion elevation and are read-only. The four RL controls are checks, not alternative height inputs.
+
+Positive and negative incline batter in opposite directions relative to the wall's drawing direction. Check the retained side in 3D when reversing a wall. Incline must stay strictly between -89.5° and +89.5°.
+
+## Choose a distribution mode
+
+| Mode | Editable input | Result |
+| --- | --- | --- |
+| Spacing | Post Spacing | Sets the requested post interval. Review the resulting end layout. |
+| Spacing (MAX) | Maximum Post Spacing | Fits even intervals within the available span without exceeding the limit. |
+| Number | Post Count | Places the requested number of displayed posts, accounting for the selected end condition. |
+
+Only the input for the selected mode is editable. In maximum-spacing and count modes, the spacing field reports the even spacing actually used. If there is no interval between displayed posts, it has no meaningful spacing to report.
+
+Post Count is an input in Number mode. Outside Number mode, do not treat its stored read-only value as an automatically updated take-off; confirm the generated posts in the drawing.
+
+**Example:** a 4000 mm wall, no offsets, **Show Both**, and **Spacing (MAX) = 1200 mm** uses four 1000 mm intervals and five posts.
+
+**Example:** the same wall with **Number = 4** and **Show Both** has four posts and three intervals, approximately 1333.33 mm apart. Post Count is a displayed count, not an interval count.
+
+## Start and end offsets
+
+Offsets trim the post set-out span without shortening the wall or backing.
+
+| Offset | Valid direction | Example |
+| --- | --- | --- |
+| Start Offset | Zero or positive, measured from the wall start | `200 mm` moves the start station 200 mm inward. |
+| End Offset | Zero or negative, measured from the wall end | `-200 mm` moves the end station 200 mm inward. |
+
+A 4000 mm wall with those offsets has a 3600 mm set-out span, from station 200 to station 3800. Offsets must remain inside the wall and leave a non-negative span.
+
+<Note>
+  Pro also has cap and modifier offsets. Those controls have their own rules and do not move the post stations. See [backing and caps](/rw-timber-pro/backing-and-caps) and [modifiers](/rw-timber-pro/modifiers).
+</Note>
+
+## End posts
+
+Choose **Show Both**, **Start Only**, **End Only** or **Hide Both**.
+
+In spacing modes, this hides the corresponding endpoint posts from the resolved layout. In **Number** mode, the requested count remains the number of displayed posts; the positions are recalculated around the chosen end condition. **Show Both** requires at least two posts in Number mode.
+
+Continue with [posts and footings](/rw-timber/posts-and-footings).
