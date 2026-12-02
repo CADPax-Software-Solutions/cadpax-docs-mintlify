@@ -9,28 +9,63 @@ Start in a test drawing with [RW Timber Free installed](/rw-timber/installation)
 <Steps>
   <Step title="Draw a straight wall">
     Select **RW Timber Free** and draw its start-to-end line on a design layer. Set **Wall Length** to `4000 mm`.
+
+
+    <Frame className="max-w-sm" >
+      <img src="/images/rw-timber/free-oip-general.png" alt="Wall length in the General section of the Object Info palette" />
+    </Frame>
   </Step>
   <Step title="Set the wall datum">
     Choose **Wall Reference: Bottom of Wall**, **Wall Height: 1200 mm** and **Vertical Incline: 0**. Start with a vertical wall so its datums are easy to see.
+
+
+    <Frame className="max-w-sm" >
+      <img src="/images/rw-timber/free-oip-general.png" alt="Wall reference, height and vertical incline in the Object Info palette" />
+    </Frame>
   </Step>
   <Step title="Set the distribution">
-    Open **Distribution** after **General** in the Object Info palette. Choose **Spacing (MAX)** with **Maximum Post Spacing: 1000 mm**. Set both offsets to zero and **End Posts: Show Both**. This gives five posts over four intervals.
+    Open **Distribution** after **General** in the Object Info palette. Choose **Spacing (MAX)** with **Maximum Post Spacing: 1000 mm**. Set both offsets to zero and **End Posts: Show Both**. This gives five posts over four intervals. In this mode, the read-only Post Count may show a previously stored value; check the post layout in the drawing.
+
+
+    <Frame className="max-w-sm" >
+      <img src="/images/rw-timber/free-oip-distribution.png" alt="Maximum post spacing and offsets in the Distribution section" />
+    </Frame>
   </Step>
   <Step title="Set the components">
     Turn **Show Backing** on and set thickness to `50 mm`. Choose square posts with width `100 mm` and circular footings with diameter `450 mm`.
 
     Choose **Custom** embedment `1200 mm`, adjustment `0`, footing top offset `0` and bottom cover `100 mm`.
+
+
+    <Frame className="max-w-sm" >
+      <img src="/images/rw-timber/free-oip-components.png" alt="Backing, post and footing controls in the Object Info palette" />
+    </Frame>
   </Step>
   <Step title="Inspect the wall">
     Check the backing, posts and footings in a 3D view, then switch to Top/Plan. **Wall Information**, at the end of the OIP, reports the calculated levels.
+
+
+    <Frame className="max-w-sm" >
+      <img src="/images/rw-timber/free-oip-levels.png" alt="Calculated top and bottom wall levels in Wall Information" />
+    </Frame>
   </Step>
   <Step title="Try the modifier guides">
     Choose **Top and Bottom** under **Modifier Type**. Turn **Show Backing** off: the backing disappears from 3D and Top/Plan, and the top guide moves onto the posts' top back edges. The bottom guide stays at the wall bottom.
 
     Turn backing on again to restore its solid and wall-edge top guide.
+
+
+    <Frame className="max-w-sm" >
+      <img src="/images/rw-timber/free-oip-modifiers.png" alt="Top and Bottom modifier guides selected and backing turned off" />
+    </Frame>
   </Step>
   <Step title="Try staged editing">
     Open **Settings**, change a value and click **Cancel** to keep the existing wall. Open it again and use **OK** to validate and save an edit.
+
+
+    <Frame className="max-w-sm" >
+      <img src="/images/rw-timber/free-settings-wall.png" alt="Free Settings dialog with OK and Cancel buttons" />
+    </Frame>
   </Step>
 </Steps>
 
