@@ -1,0 +1,24 @@
+﻿/* Keep card surfaces and text in the same theme, including system dark mode. */
+#content-area .card {
+  background-color: #ffffff;
+}
+
+#content-area .card [data-component-part="card-title"] {
+  color: #1f2937;
+}
+
+#content-area .card [data-component-part="card-content"] {
+  color: #4b5563;
+}
+
+html.dark #content-area .card {
+  background-color: #18181b;
+}
+
+html.dark #content-area .card [data-component-part="card-title"] {
+  color: #fafafa;
+}
+
+html.dark #content-area .card [data-component-part="card-content"] {
+  color: #d4d4d8;
+}
