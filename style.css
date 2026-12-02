@@ -22,3 +22,11 @@ html.dark #content-area .card [data-component-part="card-title"] {
 html.dark #content-area .card [data-component-part="card-content"] {
   color: #d4d4d8;
 }
+
+/* Product mark alongside the Pro introduction. */
+.rw-timber-page-icon {
+  float: right;
+  width: 72px;
+  height: auto;
+  margin: 0 0 1rem 1.25rem;
+}
