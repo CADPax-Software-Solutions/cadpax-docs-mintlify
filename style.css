@@ -30,3 +30,15 @@ html.dark #content-area .card [data-component-part="card-content"] {
   height: auto;
   margin: 0 0 1rem 1.25rem;
 }
+
+/* Retain the artwork detail at card scale. */
+#content-area .rw-timber-edition-card img[src$="rw-timber-tool-icon.svg"] {
+  width: 48px;
+  height: auto;
+  max-width: none;
+}
+
+#content-area .rw-timber-edition-card [data-component-part="card-icon"] {
+  width: 48px;
+  height: 38px;
+}
