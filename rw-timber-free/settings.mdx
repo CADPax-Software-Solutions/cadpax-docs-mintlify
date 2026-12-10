@@ -4,7 +4,7 @@ sidebarTitle: "Settings reference"
 description: "Reference the Wall, Distribution, Posts, Footings, Modifiers and Classes controls in RW Timber Free."
 ---
 
-Use the Object Info palette for direct edits, or open **Settings** to stage a batch. **OK** validates and saves enabled fields; **Cancel** leaves the wall unchanged.
+Use the Object Info palette for direct edits, or open **Settings** to stage a batch. All dimension fields accept explicit units (such as `mm`, `m`, or document units). **OK** validates and saves enabled fields; **Cancel** leaves the wall unchanged.
 
 Settings tabs are **Wall → Distribution → Posts → Footings → Modifiers → Classes → About**.
 
@@ -110,11 +110,11 @@ Read [posts and footings](/rw-timber/posts-and-footings) for constraints and exa
 
 ## Modifiers
 
-**Modifier Guides** offers **None**, **Top Only**, **Bottom Only** and **Top and Bottom**. Free has no endpoint offsets or extra post/footing-edge guides.
+**Modifier Type** offers **None**, **Top Only**, **Bottom Only** and **Top and Bottom**. Free has no endpoint offsets or extra post/footing-edge modifiers.
 
-With backing on, the guides follow the wall edges. With backing off, the top guide follows the top back edges of the posts across the full wall length. The bottom guide remains at the wall-bottom datum, independently of footing depth.
+With backing on, the modifiers follow the wall edges. With backing off, the top modifier follows the top back edges of the posts across the full wall length. The bottom modifier remains at the wall-bottom datum, independently of footing depth.
 
-These are open guides for your normal Vectorworks site-model workflow; the plugin does not modify the site model itself.
+These generate Vectorworks site-modifier geometry for your normal site-model workflow—run **Update Site Model** in Vectorworks to grade the terrain to the wall. The plug-in does not trigger an automatic site-model rebuild.
 
 ## Classes
 
